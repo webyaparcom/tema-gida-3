@@ -72,10 +72,10 @@
         "ru": "Стенды"
       },
       "description": {
-        "tr": "Etkinlik kavurma standı; günlük fiyatlar KDV dahil (demo).",
-        "en": "Event roasting stand; daily prices incl. VAT (demo).",
+        "tr": "Etkinlik kavurma standı; günlük fiyatlar KDV dahil.",
+        "en": "Event roasting stand; daily prices incl. VAT.",
         "ar": "ركن تحميص للمناسبات؛ أسعار يومية شاملة الضريبة (تجريبي).",
-        "de": "Event-Röststand; Tagespreise inkl. MwSt. (Demo).",
+        "de": "Event-Röststand; Tagespreise inkl. MwSt..",
         "ru": "Стойка для обжарки на мероприятиях; дневные цены с НДС (демо)."
       },
       "path": "teklif-al",

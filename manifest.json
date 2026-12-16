@@ -1,7 +1,7 @@
 {
   "name": "Kabukçu",
   "short_name": "Kabukçu",
-  "description": "Kabukçu Kavurma Evi: Gaziantep’te Antep fıstığı, fındık, badem, leblebi ve kaju kavurma atölyesi. Toptan, otel-restoran, hediye kutusu ve etkinlik kavurma standı. Demo site; içerik kurgusaldır.",
+  "description": "Kabukçu Kavurma Evi: Gaziantep’te Antep fıstığı, fındık, badem, leblebi ve kaju kavurma atölyesi. Toptan, otel-restoran, hediye kutusu ve etkinlik kavurma standı.; içerik kurgusaldır.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",
