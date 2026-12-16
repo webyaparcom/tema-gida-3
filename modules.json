@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1897,10 +1897,10 @@
           "ru": "Четыре слоя горсти фисташек"
         },
         "metin": {
-          "tr": "Kabuktan koliye kadar her parti bu katmanlardan geçer; aşağı kaydırdıkça cetvel derinleşir. Atölye, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "From shell to case, every batch passes these layers; the ruler deepens as you scroll. The roastery, product records and figures are fictional (DEMO).",
-          "ar": "من القشرة إلى الصندوق تمر كل دفعة بهذه الطبقات؛ وتتعمق المسطرة كلما نزلت. المحمصة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Von der Schale bis zum Karton durchläuft jede Charge diese Schichten; beim Scrollen wird das Lineal tiefer. Werkstatt, Produkteinträge und Zahlen sind fiktiv (DEMO).",
+          "tr": "Kabuktan koliye kadar her parti bu katmanlardan geçer; aşağı kaydırdıkça cetvel derinleşir. Atölye, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "From shell to case, every batch passes these layers; the ruler deepens as you scroll. The roastery, product records and figures are fictional.",
+          "ar": "من القشرة إلى الصندوق تمر كل دفعة بهذه الطبقات؛ وتتعمق المسطرة كلما نزلت. المحمصة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Von der Schale bis zum Karton durchläuft jede Charge diese Schichten; beim Scrollen wird das Lineal tiefer. Werkstatt, Produkteinträge und Zahlen sind fiktiv.",
           "ru": "От скорлупы до коробки каждая партия проходит эти слои; по мере прокрутки линейка углубляется. Мастерская, записи о товарах и цифры вымышленные (ДЕМО)."
         },
         "bg": "var(--mx-site-surface, #f6f7f9)",
@@ -1930,10 +1930,10 @@
           "ru": "Четыре слоя горсти фисташек"
         },
         "description": {
-          "tr": "Atölye, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "The roastery, product records and figures are fictional (DEMO).",
-          "ar": "المحمصة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Werkstatt, Produktdaten und Zahlen sind fiktiv (DEMO).",
+          "tr": "Atölye, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "The roastery, product records and figures are fictional.",
+          "ar": "المحمصة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Werkstatt, Produktdaten und Zahlen sind fiktiv.",
           "ru": "Мастерская, записи о продукции и цифры вымышленные (ДЕМО)."
         }
       },
@@ -2117,10 +2117,10 @@
           "ru": "Коробки, покидающие линию на этой неделе"
         },
         "description": {
-          "tr": "Atölye, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "The roastery, product records and figures are fictional (DEMO).",
-          "ar": "المحمصة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Werkstatt, Produktdaten und Zahlen sind fiktiv (DEMO).",
+          "tr": "Atölye, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "The roastery, product records and figures are fictional.",
+          "ar": "المحمصة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Werkstatt, Produktdaten und Zahlen sind fiktiv.",
           "ru": "Мастерская, записи о продукции и цифры вымышленные (ДЕМО)."
         }
       },
@@ -2316,10 +2316,10 @@
           "ru": "Свяжитесь с нами на одной чаше весов, найдите нас на другой"
         },
         "description": {
-          "tr": "Atölye, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "The roastery, product records and figures are fictional (DEMO).",
-          "ar": "المحمصة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Werkstatt, Produktdaten und Zahlen sind fiktiv (DEMO).",
+          "tr": "Atölye, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "The roastery, product records and figures are fictional.",
+          "ar": "المحمصة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Werkstatt, Produktdaten und Zahlen sind fiktiv.",
           "ru": "Мастерская, записи о продукции и цифры вымышленные (ДЕМО)."
         },
         "panelTitle": {
@@ -2330,7 +2330,7 @@
           "ru": "Kabukçu"
         },
         "panelText": {
-          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي.",
           "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
@@ -2635,10 +2635,10 @@
           "ru": "Фисташки на огне, граммы на весах"
         },
         "description": {
-          "tr": "Atölye, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "The roastery, product records and figures are fictional (DEMO).",
-          "ar": "المحمصة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Werkstatt, Produktdaten und Zahlen sind fiktiv (DEMO).",
+          "tr": "Atölye, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "The roastery, product records and figures are fictional.",
+          "ar": "المحمصة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Werkstatt, Produktdaten und Zahlen sind fiktiv.",
           "ru": "Мастерская, записи о продукции и цифры вымышленные (ДЕМО)."
         },
         "name2": {
@@ -2649,10 +2649,10 @@
           "ru": "Открытая этикетка"
         },
         "spot2": {
-          "tr": "Atölye, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "The roastery, product records and figures are fictional (DEMO).",
-          "ar": "المحمصة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Werkstatt, Produktdaten und Zahlen sind fiktiv (DEMO).",
+          "tr": "Atölye, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "The roastery, product records and figures are fictional.",
+          "ar": "المحمصة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Werkstatt, Produktdaten und Zahlen sind fiktiv.",
           "ru": "Мастерская, записи о продукции и цифры вымышленные (ДЕМО)."
         },
         "icon2": "label",
@@ -2664,10 +2664,10 @@
           "ru": "Учёт партии"
         },
         "spot3": {
-          "tr": "Atölye, ürün kayıtları ve rakamlar kurgusaldır (DEMO).",
-          "en": "The roastery, product records and figures are fictional (DEMO).",
-          "ar": "المحمصة وسجلات المنتجات والأرقام افتراضية (DEMO).",
-          "de": "Werkstatt, Produktdaten und Zahlen sind fiktiv (DEMO).",
+          "tr": "Atölye, ürün kayıtları ve rakamlar kurgusaldır.",
+          "en": "The roastery, product records and figures are fictional.",
+          "ar": "المحمصة وسجلات المنتجات والأرقام افتراضية.",
+          "de": "Werkstatt, Produktdaten und Zahlen sind fiktiv.",
           "ru": "Мастерская, записи о продукции и цифры вымышленные (ДЕМО)."
         },
         "icon3": "inventory"
@@ -2843,7 +2843,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Gaziantep’te Antep fıstığı, fındık, badem, leblebi ve kaju kavuran kurgusal demo atölye. İşletme kayıt no: TR-27-K-DEMO",
+          "tr": "Gaziantep’te Antep fıstığı, fındık, badem, leblebi ve kaju kavuran. İşletme kayıt no: TR-27-K-DEMO",
           "en": "A fictional demo roastery for pistachios, hazelnuts, almonds, chickpeas and cashews in Gaziantep. Business registration no: TR-27-K-DEMO",
           "ar": "محمصة تجريبية افتراضية للفستق الحلبي والبندق واللوز والحمص والكاجو في غازي عنتاب. رقم تسجيل المنشأة: TR-27-K-DEMO",
           "de": "Fiktive Demo-Rösterei für Pistazien, Haselnüsse, Mandeln, Kichererbsen und Cashews in Gaziantep. Gewerbeanmeldung Nr.: TR-27-K-DEMO",
@@ -2942,7 +2942,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -3249,10 +3249,10 @@
         },
         "kvkkUrl": "kisiselveriler",
         "successText": {
-          "tr": "Talebiniz hazırlandı; stand atölyenin onayıyla kesinleşir. (Demo)",
-          "en": "Your request is ready; the stand is confirmed once the roastery approves it. (Demo)",
+          "tr": "Talebiniz hazırlandı; stand atölyenin onayıyla kesinleşir.",
+          "en": "Your request is ready; the stand is confirmed once the roastery approves it.",
           "ar": "طلبك جاهز؛ ويصبح الركن مؤكدًا بعد موافقة المحمصة. (تجريبي)",
-          "de": "Ihre Anfrage wurde vorbereitet; der Stand wird mit der Bestätigung der Werkstatt verbindlich. (Demo)",
+          "de": "Ihre Anfrage wurde vorbereitet; der Stand wird mit der Bestätigung der Werkstatt verbindlich.",
           "ru": "Ваша заявка подготовлена; стенд будет подтверждён после одобрения мастерской. (Демо)"
         },
         "konu": {
